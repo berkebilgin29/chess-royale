@@ -1,70 +1,56 @@
-# chess2
+<div align="center">
+  <h1>👑 Chess Royale</h1>
+  <p><i>A next-generation mobile, portrait, draft-based chess battle game!</i></p>
+  <p>
+    <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+    <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
+    <img src="https://img.shields.io/badge/Status-In_Development-FFB300?style=for-the-badge" />
+  </p>
+</div>
 
-**chess2** is a mobile, portrait, 2.5D-style, draft-based chess battle game built with **Flutter + Flame**.
+---
 
-> Ordunu kur. Şahı ele geçir.
+> ⚠️ **Note:** This project is currently in active development. / Bu proje şu anda aktif geliştirme aşamasındadır.
 
-## 🎮 Game Concept
+---
 
-Build a chess army with a fixed 20-point budget, place pieces secretly on a 6×6 board, then battle a fake online opponent under equal rules. Capture the enemy King to win!
+## 🇹🇷 Türkçe (Turkish)
 
-This is **NOT** classic chess — it's a collectible army-building chess battle game with a premium mobile game feel.
+**Chess Royale**, klasik satrancı, modern mobil oyun dinamikleri (desteler, bütçeyle ordu kurma, arenalar) ile birleştiren yepyeni bir strateji oyunudur. Klasik taşların hareket kuralları korunurken, oyunun amacı "Şahı esir almak" yerine standart satrançtaki gibi "Şah Mat" yapmaktır. 
 
-## ✨ Features
+### 🌟 Öne Çıkan Özellikler
+* **Bütçeli Ordu Kurma (Draft):** Oyunculara verilen 20 puanlık bütçe ile kendi stratejine uygun satranç desteni oluştur.
+* **Gizli Yerleşim (Secret Placement):** 6x6'lık haritada ordunu rakibinden gizli bir şekilde kendi bölgende diz.
+* **Akıllı Yapay Zeka (AI):** Sadece legal hamleleri yapabilen, en değerli taşlarını hedef alan ve zekice hamleler düşünen entegre rakip bot.
+* **Şah Mat ve Pat Sistemi:** Tamamen profesyonel satranç kurallarına sadık; şah tehdit altındayken oyuncu sadece kurtarıcı hamleleri yapabilir.
+* **Arena ve ELO Sistemi:** Her maç kazandığında ELO (Kupa) kazan, puanın arttıkça yeni arenalara yüksel.
+* **Premium Arayüz:** Modern "Clash Royale" esintili menüler, 2.5D izometrik arka planlar, şık animasyonlar ve titreşimli (haptic) geri bildirimler.
 
-- **6 preset armies** — Balanced, Queen Rush, Rook Wall, Knight Attack, Heavy Strike, Swarm Control
-- **Custom army drafting** — build your own with +/- controls, 20-point budget
-- **Secret placement** — place pieces in your zone, opponent placement is hidden
-- **Turn-based battle** — tap to select, highlight legal moves, capture pieces
-- **Smart AI opponent** — prioritizes King capture, takes high-value pieces, advances
-- **Fake matchmaking** — random opponent names, ratings, army selection
-- **Full game flow** — Splash → Menu → Matchmaking → Draft → Placement → Battle → Result
-- **Profile & stats** — tracks wins, losses, rating, win rate
-- **Polished UI** — 2.5D royal chess kingdom theme, gold accents, gradients, animations
+### 🚀 Nasıl Başlatılır?
+1. Flutter ortamınızın kurulu olduğundan emin olun (`flutter --version`).
+2. Depoyu klonlayın ve bağımlılıkları indirin: `flutter pub get`.
+3. Oyunu cihazınızda veya simülatörde çalıştırın: `flutter run`.
 
-## 🛠 Tech Stack
+---
 
-- **Flutter 3.44.1** — Mobile app framework
-- **Flame 1.37.0** — Game engine (planned for enhanced battle scene)
-- **Dart 3.12.1** — Language
-- **SharedPreferences** — Local persistence
-- **No Firebase, no ads, no IAP, no server, no WebView**
+## 🇬🇧 English
 
-## 📱 Screens
+**Chess Royale** is a brand new strategy game that combines classic chess rules with modern mobile gaming dynamics (decks, budget-based army building, arenas). While the classic movement rules of the pieces are preserved, the game follows professional chess rules enforcing "Checkmate" rather than simply capturing the King.
 
-1. **Splash** — Logo animation, auto-navigate
-2. **Main Menu** — Hero layout with play button and navigation
-3. **Matchmaking** — Animated opponent search with VS emblem
-4. **Draft / Decks** — Army building with presets and piece cards
-5. **Placement** — Interactive board with piece tray
-6. **Battle** — Turn-based gameplay with AI opponent
-7. **Result** — Win/Loss display with stats
-8. **Profile** — Player stats and name editing
-9. **How To Play** — Rules explanation
-10. **Settings** — Sound, animations, coordinates toggles
+### 🌟 Key Features
+* **Budget Army Drafting:** Build a custom chess deck tailored to your strategy using a fixed 20-point budget.
+* **Secret Placement:** Secretly place your army in your zone on the 6x6 map before the battle begins.
+* **Smart AI Opponent:** A fully integrated opponent bot that calculates legal moves, hunts down your most valuable pieces, and poses a real tactical threat.
+* **Strict Check/Checkmate System:** Built entirely on professional chess rules. If your King is in check, you are forced to protect it. No illegal moves allowed.
+* **Arena & ELO System:** Gain ELO (Trophies) for every match you win, and progress through visually distinct arenas as you rank up.
+* **Premium UI/UX:** Features a modern "Clash Royale" inspired menu, 2.5D isometric backgrounds, slick animations, and satisfying haptic feedback.
 
-## 🎨 Design System
+### 🚀 Quick Start
+1. Ensure you have Flutter installed (`flutter --version`).
+2. Clone the repo and get dependencies: `flutter pub get`.
+3. Run the game on your device/emulator: `flutter run`.
 
-All visuals are defined in:
-- `lib/theme/chess2_theme.dart` — Colors, gradients, shadows, text styles, spacing
-- `lib/theme/chess2_assets.dart` — Asset path constants for easy replacement
-
-## 🚀 Quick Start
-
-```bash
-# Ensure Flutter is installed
-flutter --version
-
-# Get dependencies
-flutter pub get
-
-# Run on connected device/emulator
-flutter run
-
-# Analyze code
-flutter analyze
-```
-
-## 📄 License
-
-MIT
+---
+<div align="center">
+  <p>Developed with ❤️ using Flutter.</p>
+</div>
