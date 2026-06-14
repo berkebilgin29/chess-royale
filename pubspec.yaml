@@ -1,0 +1,33 @@
+name: chess2
+description: "chess2 — A 2.5D draft-based chess battle mobile game"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flame: ^1.23.0
+  shared_preferences: ^2.5.0
+  google_fonts: ^6.2.0
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/backgrounds/
+    - assets/images/pieces/
+    - assets/images/board/
+    - assets/images/ui/
+    - assets/images/avatars/
+    - assets/images/effects/
+    - assets/images/logo/
+    - assets/audio/
